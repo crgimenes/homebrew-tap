@@ -1,6 +1,6 @@
 cask "kutta" do
-  version "0.0.13"
-  sha256 "99728068d47b8c818c4f5290dc280523fb10ef15a52e2b43889c51b33e090824"
+  version "0.1.12"
+  sha256 "43eed2e63504e6f86119d7a9a7f2a861d9eaf1b57cd220384a614f3ea311c2dc"
 
   url "https://github.com/crgimenes/kutta/releases/download/v#{version}/kutta-darwin-universal.zip"
   name "kutta"
